@@ -1,0 +1,24 @@
+{
+  "episode_id": "ep001_derinkuyu",
+  "stage_evaluated": 1,
+  "evaluated_at": "2026-12-05T07:44:21.847681+00:00",
+  "publication_blocked": false,
+  "summary_counts": {
+    "critical": 0,
+    "major": 0,
+    "minor": 0,
+    "informational": 0
+  },
+  "editorial_metrics": {
+    "total_segments": 10,
+    "total_words": 730,
+    "total_characters": 5139,
+    "estimated_duration_minutes_at_130wpm": 5.62,
+    "documented_humor_beats": 13
+  },
+  "source_coverage": {
+    "defined_sources_count": 12,
+    "claims_logged": 23
+  },
+  "findings": []
+}

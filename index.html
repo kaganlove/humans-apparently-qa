@@ -95,22 +95,6 @@
             </div>
 
     
-        <h2>2. Proposed Historical Refinement — Segment 07 (20,000 vs. ~2,000 Capacity)</h2>
-        <div class="card">
-          <div class="mono-tag">SOURCE BASIS: S10 — Prof. Davide Tanasi (Archaeologist &amp; Professor of History, University of South Florida), quoted by Maya Chawla in Architectural Digest (12 Oct 2026)</div>
-          <p class="small"><em>"While the oft-cited figure for Derinkuyu&#x27;s population is 20,000, Tanasi notes that there is no visible arithmetic behind that number. &#x27;The one estimate I have seen that shows its work counted the rooms, noting they average about four square meters and would suit a family of five, and arrived at roughly 2,000 people,&#x27; he continues. Placing its population ten times smaller than the headline number, this estimate might come as a surprise. That said, Tanasi agrees that Derinkuyu was most definitely large enough to shelter thousands for a while, though not intended as a place for anyone to live year-round."</em></p>
-          <div class="grid-2">
-            <div class="diff-box">
-              <div class="mono-tag">CURRENT LOCKED SEGMENT 07 (76 words)</div>
-              <p>Popular accounts frequently suggest that Derinkuyu could accommodate twenty thousand people.</p><p>The precise capacity has not been established with sufficient confidence.</p><p>Nor do we know exactly how long an entire community could remain below ground without resupplying.</p><p>The archaeological features are consistent with a settlement designed to shelter people during periods of danger. That does not establish that its occupants lived beneath the surface permanently.</p><p>A distinction worth making, particularly if one is considering purchasing property.</p>
-            </div>
-            <div class="diff-box proposed">
-              <div class="mono-tag">PROPOSED REVISED SEGMENT 07 (87 words · +63 credits)</div>
-              <p>Popular accounts frequently claim that Derinkuyu could hold twenty thousand people.</p><p>Archaeologists have noted that this figure comes with no clear calculation behind it.</p><p>One room-by-room estimate, based on chambers averaging roughly four square meters, puts the capacity closer to two thousand, although the true figure remains uncertain.</p><p>Nor do we know how long an entire community could remain below ground without resupplying, and the evidence points to temporary shelter during danger rather than permanent residence.</p><p>Even in antiquity, human real estate descriptions appear to have rounded generously.</p>
-            </div>
-          </div>
-        </div>
-        
 
     <h2>3. Representative 1920×1080 Cycles Stills</h2>
     <div class="grid-3">
@@ -178,13 +162,40 @@
       <table>
         <thead><tr><th>Environment</th><th>GPU / Hardware</th><th>Engine</th><th>Settings</th><th>Measured Frame</th><th>Projected Ep001</th></tr></thead>
         <tbody>
+                <tr>
+                  <td class="mono">cloud_vm_cpu_fallback</td>
+                  <td>None (2 vCPU Cloud VM)</td>
+                  <td class="mono">scene_01_chamber · CYCLES (CPU)</td>
+                  <td class="mono">1920x1080 @ 9 spp</td>
+                  <td class="mono">90.78 s / frame</td>
+                  <td class="mono">Avg: 132.03h · Worst: 175.73h</td>
+                </tr>
+                
+                <tr>
+                  <td class="mono">cloud_vm_cpu_fallback</td>
+                  <td>None (2 vCPU Cloud VM)</td>
+                  <td class="mono">scene_02_cutaway · CYCLES (CPU)</td>
+                  <td class="mono">1920x1080 @ 9 spp</td>
+                  <td class="mono">24.0 s / frame</td>
+                  <td class="mono">Avg: 132.03h · Worst: 175.73h</td>
+                </tr>
+                
+                <tr>
+                  <td class="mono">cloud_vm_cpu_fallback</td>
+                  <td>None (2 vCPU Cloud VM)</td>
+                  <td class="mono">scene_03_stone_door · CYCLES (CPU)</td>
+                  <td class="mono">1920x1080 @ 9 spp</td>
+                  <td class="mono">91.54 s / frame</td>
+                  <td class="mono">Avg: 132.03h · Worst: 175.73h</td>
+                </tr>
+                
             <tr>
-              <td class="mono">local_gpu_desktop (Pending Run)</td>
-              <td>Your Local NVIDIA Desktop GPU (OptiX / CUDA)</td>
-              <td class="mono">CYCLES (OPTIX)</td>
+              <td class="mono">local_nvidia_gpu_desktop (Pending)</td>
+              <td>Windows Local NVIDIA GPU (OptiX)</td>
+              <td class="mono">All 3 Scenes · CYCLES (OPTIX)</td>
               <td class="mono">1920x1080 @ 64 spp + OptiX Denoise</td>
-              <td class="mono">Run <code>python3 scripts/sync_local_gpu.py --action benchmark --push</code></td>
-              <td class="mono">Measured automatically before Stage 4 commit</td>
+              <td class="mono">Run <code>.\scripts\run_windows_gpu.ps1 -Action benchmark -Push</code></td>
+              <td class="mono">Avg &amp; Worst-Case reported automatically</td>
             </tr>
             </tbody>
       </table>

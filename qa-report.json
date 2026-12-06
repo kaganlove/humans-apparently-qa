@@ -1,11 +1,11 @@
 {
   "episode_id": "ep001_derinkuyu",
-  "stage_evaluated": 2,
-  "evaluated_at": "2026-12-05T23:01:54.034269+00:00",
+  "stage_evaluated": 1,
+  "evaluated_at": "2026-12-06T06:30:01.527189+00:00",
   "publication_blocked": false,
   "summary_counts": {
     "critical": 0,
-    "major": 0,
+    "major": 2,
     "minor": 0,
     "informational": 0
   },
@@ -20,5 +20,20 @@
     "defined_sources_count": 12,
     "claims_logged": 23
   },
-  "findings": []
+  "findings": [
+    {
+      "severity": "major",
+      "sequence": "audition_D",
+      "evidence": "Missing audition_D.wav",
+      "recommendation": "Synthesize all 5 narrator audition candidates.",
+      "status": "open"
+    },
+    {
+      "severity": "major",
+      "sequence": "audition_E",
+      "evidence": "Missing audition_E.wav",
+      "recommendation": "Synthesize all 5 narrator audition candidates.",
+      "status": "open"
+    }
+  ]
 }

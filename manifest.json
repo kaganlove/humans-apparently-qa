@@ -10,7 +10,7 @@
     "stage_2_v4_approved_baseline",
     "stage_3_v5_cinematic_pacing"
   ],
-  "generated_at": "2026-12-06T06:29:54Z",
+  "generated_at": "2026-12-06T06:32:03Z",
   "cache_busted_review_url": "https://kaganlove.github.io/humans-apparently-qa/v6.html",
   "preserved_v5_review_url": "https://kaganlove.github.io/humans-apparently-qa/v5.html",
   "approved_narrator": {
@@ -179,7 +179,7 @@
       "rel_url": "assets/compare_still_01_v3_vs_v4_c40ede1c.jpg",
       "revision_alias": "assets/compare_still_01_v3_vs_v4.jpg",
       "visual_revision": "stage_2_v4_v3_vs_v4",
-      "generated_at": "2026-12-06T06:29:51Z",
+      "generated_at": "2026-12-06T06:32:01Z",
       "sha256": "c40ede1c2f3189fad4e8ec3b2a56379ed78a7f435d991f52630c6a5c89cd7579",
       "sha256_short": "c40ede1c2f31",
       "bytes": 384708
@@ -229,7 +229,7 @@
       "rel_url": "assets/compare_still_02_v3_vs_v4_ea395402.jpg",
       "revision_alias": "assets/compare_still_02_v3_vs_v4.jpg",
       "visual_revision": "stage_2_v4_v3_vs_v4",
-      "generated_at": "2026-12-06T06:29:51Z",
+      "generated_at": "2026-12-06T06:32:01Z",
       "sha256": "ea395402451a5cca8f514b6e2762f3778ca14ae9e9aaaba99c9340669294aa08",
       "sha256_short": "ea395402451a",
       "bytes": 404035
@@ -279,7 +279,7 @@
       "rel_url": "assets/compare_still_03_v3_vs_v4_454c501b.jpg",
       "revision_alias": "assets/compare_still_03_v3_vs_v4.jpg",
       "visual_revision": "stage_2_v4_v3_vs_v4",
-      "generated_at": "2026-12-06T06:29:52Z",
+      "generated_at": "2026-12-06T06:32:02Z",
       "sha256": "454c501b6ec737e66ffcc81fa768dfe5798f79c7baadfb8ab572bb80cafc5bf9",
       "sha256_short": "454c501b6ec7",
       "bytes": 333297

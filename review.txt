@@ -1,6 +1,6 @@
 STATUS: stage_4_v6_paper_archive_proof_of_concept
 VISUAL_REVISION: stage_4_v6_paper_archive
-GENERATED_AT: 2026-12-06T06:29:54Z
+GENERATED_AT: 2026-12-06T06:32:03Z
 EPISODE: ep001_derinkuyu
 LOCKED_NARRATOR: Candidate E — The Disappointed Machine (UBLHUGM5TXUP5zyPBpdS)
 QA_BLOCKED: False
